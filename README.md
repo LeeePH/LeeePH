@@ -1,12 +1,12 @@
 # Hi! I'm Lee Bernard Nillar 👋
 
-### Aspiring Full-Stack Developer | Musician
+### Aspiring A.I Engineer | Musician
 
 ---
 
 ### 🚀 About Me
 
-I'm a second year student currently studying Bachelor of Science in Information Technology at Quezon City University. I love to
+I'm a third year student currently studying Bachelor of Science in Information Technology at Quezon City University. I love to
 design and develop things that will help the people in their everyday lives!
 
 ---
