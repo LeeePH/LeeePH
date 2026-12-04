@@ -49,7 +49,6 @@ design and develop things that will help the people in their everyday lives!
 
 ### 📈 GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=LeeePH&show_icons=true&theme=radical)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LeeePH&layout=compact&theme=radical)
 
